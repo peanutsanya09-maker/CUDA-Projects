@@ -11,6 +11,8 @@ add_executable(
         image_blur
         src/main.cpp
         src/blur.cu
+        ../matrixMultiplication/include/matrix_mul.cuh
+        ../matrixMultiplication/src/matrix_mul.cu
 )
 
 target_include_directories(

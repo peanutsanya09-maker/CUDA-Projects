@@ -25,7 +25,7 @@
 
 使用 CUDA 将 RGB 彩色图像转换为灰度图像。
 
-### 02. Image Blur
+### 02. Naive Image Blur
 
 `imageBlur/`
 
