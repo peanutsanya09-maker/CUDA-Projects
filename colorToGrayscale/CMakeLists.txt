@@ -13,9 +13,12 @@ add_executable(
         src/grayscale.cu
         src/grayscale.cu
         include/grayscale.cuh
-        include/cuda_utils.h
-        third_party/stb_image.h
-        third_party/stb_image_write.h
+        ../include/cuda_utils.h
+        ../third_party/stb_image.h
+        ../third_party/stb_image_write.h
+        ../imageBlur/include/blur.cuh
+        ../imageBlur/src/blur.cu
+        ../imageBlur/src/main.cpp
 )
 
 target_include_directories(

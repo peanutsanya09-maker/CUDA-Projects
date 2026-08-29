@@ -1,6 +1,6 @@
 #include "grayscale.cuh"
 #include <cuda_runtime.h>
-#include "cuda_utils.h"
+#include "../../include/cuda_utils.h"
 
 __global__ void colorToGrayscaleKernel(
     unsigned char* input,

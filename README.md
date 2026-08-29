@@ -6,7 +6,7 @@
 
 # CUDA Projects
 
-Hands-on CUDA and parallel computing projects, from basic kernels to performance-oriented GPU programming.
+记录学习 CUDA 与并行计算过程中完成的实践项目，从基础 Kernel 到面向性能优化的 GPU 编程。
 
 ![CUDA](https://img.shields.io/badge/CUDA-13.2-76B900?logo=nvidia&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-17-00599C?logo=cplusplus&logoColor=white)
@@ -17,41 +17,70 @@ Hands-on CUDA and parallel computing projects, from basic kernels to performance
 
 ---
 
-## Projects
+## 项目目录
 
 ### 01. Color to Grayscale
 
 `colorToGrayscale/`
 
-Convert RGB images to grayscale using CUDA.
+使用 CUDA 将 RGB 彩色图像转换为灰度图像。
+
+### 02. Image Blur
+
+`imageBlur/`
+
+使用 CUDA 实现基于邻域像素平均的 RGB 图像 Box Blur 模糊处理。
 
 ---
 
-## Project Overview
+## 项目简介
 
-### Color to Grayscale
+### 01. Color to Grayscale
 
-This project implements RGB-to-grayscale image conversion using CUDA.
+该项目使用 CUDA 实现 RGB 图像到灰度图像的转换。
 
-Each CUDA thread processes one pixel of the input image.
+每个 CUDA 线程负责处理输入图像中的一个像素，并根据 RGB 通道计算对应的灰度值。
 
-Main concepts practiced in this project:
+主要实践内容：
 
-- CUDA kernel functions
+- CUDA Kernel 函数
 - `cudaMalloc`
 - `cudaMemcpy`
 - `cudaFree`
-- Host and device memory
-- 2D grids and blocks
-- Thread-to-pixel mapping
-- Row-major memory layout
-- CUDA error checking
-- CMake project organization
-
+- Host 与 Device 内存
+- 2D Grid 与 2D Block
+- Thread 到 Pixel 的映射
+- Row-major 内存布局
+- CUDA 错误检查
+- CMake 项目组织
 
 ---
 
-## Learning Roadmap
-### 01. Color to Grayscale
-**Topics:** CUDA kernel launch, 2D grids and blocks, thread indexing, row-major memory layout, `cudaMalloc`, `cudaMemcpy`, `cudaFree`, CUDA error checking.
+### 02. Image Blur
 
+该项目使用 CUDA 实现基础的 Box Blur 图像模糊处理。
+
+每个 CUDA 线程负责一个输出像素，并读取该像素周围的邻域像素，通过计算 RGB 通道的平均值得到模糊结果。
+
+主要实践内容：
+
+- 2D Thread 映射
+- 邻域像素访问
+- 图像边界处理
+- RGB 多通道处理
+- Row-major 索引
+- Global Memory 访问
+- CUDA 内存管理
+- Box Blur 算法
+
+---
+
+## 学习路线记录
+
+### 01. Color to Grayscale
+
+**知识点：** CUDA Kernel 启动、2D Grid 与 Block、线程索引、Row-major 内存布局、`cudaMalloc`、`cudaMemcpy`、`cudaFree`、CUDA 错误检查。
+
+### 02. Image Blur
+
+**知识点：** 2D Thread 映射、邻域访问、边界处理、RGB 多通道处理、Global Memory 访问、Box Blur。
