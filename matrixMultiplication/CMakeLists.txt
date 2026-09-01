@@ -12,6 +12,7 @@ add_executable(
         src/main.cpp
         src/matrix_mul.cu
         src/main.cpp
+        ../../QTest/main.cpp
 )
 
 target_include_directories(

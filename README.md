@@ -74,6 +74,29 @@
 - Box Blur 算法
 
 ---
+### 03. matrixMultiplication
+`matrixMultiplication/`
+
+使用 CUDA 实现基础矩阵乘法。
+
+每个 CUDA 线程负责计算输出矩阵中的一个元素 `C[row][col]`，通过读取矩阵 A 的一行和矩阵 B 的一列完成点积运算。
+
+主要实践内容：
+
+- 2D Grid 与 2D Block
+- Thread 到矩阵元素的映射
+- Row-major 内存布局
+- 矩阵二维索引的一维展开
+- `A[row * K + k]`
+- `B[k * N + col]`
+- Global Memory 访问
+- `cudaMalloc`
+- `cudaMemcpy`
+- `cudaFree`
+- CUDA Kernel 启动与错误检查
+- 基础矩阵乘法并行化
+
+---
 
 ## 学习路线记录
 
@@ -84,3 +107,7 @@
 ### 02. Image Blur
 
 **知识点：** 2D Thread 映射、邻域访问、边界处理、RGB 多通道处理、Global Memory 访问、Box Blur。
+
+### 03. Matrix Multiplication
+
+**知识点：** 2D Thread 映射、Row-major 矩阵索引、矩阵乘法点积、Global Memory 访问、CUDA 内存管理、一个 Thread 计算一个输出矩阵元素。
